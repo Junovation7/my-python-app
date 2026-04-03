@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# MCP credentials (민감 정보 - 커밋 금지)
+gcp-oauth.keys.json
+.gdrive-server-credentials.json
