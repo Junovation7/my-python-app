@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "gdrive": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-gdrive"
+      ],
+      "env": {
+        "GDRIVE_OAUTH_PATH": "${workspaceFolder}/gcp-oauth.keys.json",
+        "GDRIVE_CREDENTIALS_PATH": "${workspaceFolder}/.gdrive-server-credentials.json"
+      }
+    }
+  }
+}
